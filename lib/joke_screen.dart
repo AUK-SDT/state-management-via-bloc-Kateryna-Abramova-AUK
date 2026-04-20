@@ -11,7 +11,6 @@ class JokeScreen extends StatefulWidget {
 }
 
 class _JokeScreenState extends State<JokeScreen> {
-  // Favorites stay in the UI state as they are a local feature, not from the API
   final List<DadJoke> _favorites = [];
 
   void _toggleFavorite(DadJoke joke) {

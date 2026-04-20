@@ -10,8 +10,9 @@ void main() {
       create: (context) => JokeService(),
       child: BlocProvider(
         create: (context) =>
-            JokeBloc(RepositoryProvider.of<JokeService>(context))
-              ..add(LoadJokeEvent()),
+            JokeBloc(RepositoryProvider.of<JokeService>(context))..add(
+              LoadJokeEvent(),
+            ), //create the BLoC, then immediately call add(LoadJokeEvent()) on it
         child: const MyApp(),
       ),
     ),
